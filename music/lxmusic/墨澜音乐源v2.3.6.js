@@ -1,4 +1,4 @@
-/*!
+/*!00
  * @name 墨澜聚合音源
  * @description 全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐
  * @version 2.3.6
